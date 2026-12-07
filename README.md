@@ -36,7 +36,10 @@ tests/           # Playwright E2E tests
 
 [Playwright](https://playwright.dev/) E2E tests live in `tests/` and cover the landing page, archives, post navigation, search, scroll-to-top, images, and 404 handling.
 
+Install the matching Chromium build after installing or updating dependencies, then run the tests:
+
 ```
+npx playwright install chromium
 npx playwright test
 ```
 

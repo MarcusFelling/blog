@@ -30,6 +30,9 @@ jobs:
       - name: Install npm dependencies
         run: npm ci
 
+      - name: Show locked Playwright version
+        run: npx --no-install playwright --version
+
       - name: Check Squad configuration
         run: npm run squad:check
 

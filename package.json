@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@bradygaster/squad-cli": "0.11.0",
-    "@playwright/test": "^1.57.0",
+    "@playwright/test": "^1.61.1",
     "@types/node": "^24.10.0"
   },
   "overrides": {
